@@ -1,0 +1,58 @@
+Exploratory Data Analysis Report
+==================================================
+
+Dataset Shape:
+(5000, 25)
+
+Missing Values:
+Breed               0
+Weight_kg           0
+Age_years           0
+Age_Group           0
+BCS                 0
+RBC                 0
+Hb                  0
+WBC                 0
+Platelets           0
+Glucose             0
+Creatinine          0
+ALT                 0
+Vd                  0
+ke                  0
+CL                  0
+Half_Life_hr        0
+fi                  0
+Effective_Dose      0
+Xylazine_Dose       0
+AUC                 0
+Cmax                0
+CYP2B11_Genotype    0
+Severity_Score      0
+Dose_Class          0
+Safe_Unsafe         0
+dtype: int64
+
+Summary Statistics:
+         Weight_kg    Age_years  ...  Severity_Score  Safe_Unsafe
+count  5000.000000  5000.000000  ...     5000.000000  5000.000000
+mean     24.827708     7.663880  ...        0.133800     0.866600
+std      11.917248     4.223605  ...        0.341644     0.340041
+min       4.010000     0.400000  ...        0.000000     0.000000
+25%      13.187500     4.000000  ...        0.000000     1.000000
+50%      26.745000     7.700000  ...        0.000000     1.000000
+75%      32.930000    11.300000  ...        0.000000     1.000000
+max      54.990000    15.000000  ...        2.000000     1.000000
+
+[8 rows x 21 columns]
+
+Target Class Counts:
+Safe_Unsafe
+1    4333
+0     667
+Name: count, dtype: int64
+
+Target Class Percentages:
+Safe_Unsafe
+1    86.66
+0    13.34
+Name: proportion, dtype: float64

@@ -1,0 +1,25 @@
+XGBoost Results
+==================================================
+
+Best Parameters:
+{'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 7, 'n_estimators': 200, 'subsample': 1.0}
+
+Accuracy : 0.9720
+Precision : 0.9715
+Recall : 0.9720
+F1 Score : 0.9715
+ROC AUC : 0.9971
+
+Confusion Matrix:
+[[114  19]
+ [  9 858]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.86      0.89       133
+           1       0.98      0.99      0.98       867
+
+    accuracy                           0.97      1000
+   macro avg       0.95      0.92      0.94      1000
+weighted avg       0.97      0.97      0.97      1000

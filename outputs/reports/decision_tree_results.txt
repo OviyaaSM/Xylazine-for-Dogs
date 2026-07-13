@@ -1,0 +1,17 @@
+Decision Tree Results
+==================================================
+
+Accuracy : 0.946
+Precision : 0.9437627445029355
+Recall : 0.946
+F1 Score : 0.9434738636363638
+ROC AUC : 0.9088031497428692
+
+              precision    recall  f1-score   support
+
+           0       0.87      0.70      0.78       133
+           1       0.96      0.98      0.97       867
+
+    accuracy                           0.95      1000
+   macro avg       0.91      0.84      0.87      1000
+weighted avg       0.94      0.95      0.94      1000

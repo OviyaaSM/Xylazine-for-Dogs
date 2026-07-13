@@ -1,0 +1,17 @@
+Logistic Regression Results
+==================================================
+
+Accuracy : 0.627
+Precision : 0.7941678905724776
+Recall : 0.627
+F1 Score : 0.6851327999102803
+ROC AUC : 0.5897008958382115
+
+              precision    recall  f1-score   support
+
+           0       0.17      0.47      0.25       133
+           1       0.89      0.65      0.75       867
+
+    accuracy                           0.63      1000
+   macro avg       0.53      0.56      0.50      1000
+weighted avg       0.79      0.63      0.69      1000
