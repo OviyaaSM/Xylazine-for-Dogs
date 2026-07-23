@@ -1,0 +1,9 @@
+Random Forest Multiple Runs Summary
+==================================================
+
+Mean Accuracy: 95.22%
+Standard Deviation: 0.62%
+Mean Precision: 0.9522
+Mean Recall: 0.9522
+Mean F1 Score: 0.9486
+Mean ROC-AUC: 0.9848

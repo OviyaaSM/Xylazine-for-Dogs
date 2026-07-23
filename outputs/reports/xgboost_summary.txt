@@ -1,0 +1,9 @@
+XGBoost Multiple Runs Summary
+==================================================
+
+Mean Accuracy: 97.97%
+Standard Deviation: 0.47%
+Mean Precision: 0.9795
+Mean Recall: 0.9797
+Mean F1 Score: 0.9794
+Mean ROC-AUC: 0.9959

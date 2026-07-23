@@ -1,0 +1,9 @@
+Logistic Regression Multiple Runs Summary
+==================================================
+
+Mean Accuracy: 64.23%
+Standard Deviation: 1.03%
+Mean Precision: 0.8000
+Mean Recall: 0.6423
+Mean F1 Score: 0.6973
+Mean ROC-AUC: 0.5987

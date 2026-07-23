@@ -47,7 +47,10 @@ df = df.drop_duplicates()
 
 y = df["Safe_Unsafe"]
 
-X = df.drop(columns=["Safe_Unsafe", "Dose_Class"])
+X = df.drop(columns=[
+    "Safe_Unsafe",
+    "Dose_Class"
+])
 
 print("\nFeature Shape:", X.shape)
 print("Target Shape:", y.shape)

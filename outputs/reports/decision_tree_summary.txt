@@ -1,0 +1,9 @@
+Decision Tree Multiple Runs Summary
+==================================================
+
+Mean Accuracy: 94.76%
+Standard Deviation: 0.41%
+Mean Precision: 0.9466
+Mean Recall: 0.9476
+Mean F1 Score: 0.9441
+Mean ROC-AUC: 0.8852

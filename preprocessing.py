@@ -21,7 +21,11 @@ duplicates = df.duplicated().sum()
 print("Duplicate rows:", duplicates)
 df = df.drop_duplicates()   
 y = df["Safe_Unsafe"]
-X = df.drop(columns=["Safe_Unsafe", "Dose_Class"])
+X = df.drop(columns=[
+    "Safe_Unsafe",
+    "Dose_Class",
+    "Severity_Score"
+])
 print(X.shape)
 print(y.shape)
 categorical_features = X.select_dtypes(include=["object"]).columns.tolist()
