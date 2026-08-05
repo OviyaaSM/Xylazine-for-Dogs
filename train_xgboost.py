@@ -16,11 +16,11 @@ from sklearn.metrics import (
     classification_report,
     ConfusionMatrixDisplay
 )
-X_train = joblib.load("saved_models/X_train_tree.pkl")
-X_test = joblib.load("saved_models/X_test_tree.pkl")
+X_train = joblib.load("outputs/saved_models/X_train_tree.pkl")
+X_test = joblib.load("outputs/saved_models/X_test_tree.pkl")
 
-y_train = joblib.load("saved_models/y_train.pkl")
-y_test = joblib.load("saved_models/y_test.pkl")
+y_train = joblib.load("outputs/saved_models/y_train.pkl")
+y_test = joblib.load("outputs/saved_models/y_test.pkl")
 xgb = XGBClassifier(
 
     random_state=42,

@@ -1,0 +1,18 @@
+Wilcoxon Signed-Rank Test Results
+=======================================================
+
+XGBoost vs Logistic Regression
+Statistic : 0.0000
+P-value   : 0.001953
+Significant (p < 0.05): Yes
+
+XGBoost vs Decision Tree
+Statistic : 0.0000
+P-value   : 0.001953
+Significant (p < 0.05): Yes
+
+XGBoost vs Random Forest
+Statistic : 0.0000
+P-value   : 0.001953
+Significant (p < 0.05): Yes
+

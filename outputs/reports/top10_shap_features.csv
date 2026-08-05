@@ -1,0 +1,11 @@
+Feature,Mean_SHAP
+remainder__Xylazine_Dose,3.8317058
+remainder__Effective_Dose,1.204355
+remainder__WBC,0.2736635
+remainder__Cmax,0.27329367
+remainder__RBC,0.23243164
+remainder__Weight_kg,0.14654183
+remainder__Glucose,0.11442771
+remainder__ALT,0.10664131
+remainder__fi,0.10435002
+remainder__Vd,0.0896241
